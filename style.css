@@ -1,0 +1,38 @@
+/* ── General ── */
+body {
+    background-color: #f0f2f5;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* ── Tabla ── */
+.table thead {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.table tbody tr:hover {
+    background-color: #f0f4ff;
+}
+
+td img {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* ── Fila nueva destacada ── */
+tr.fila-nueva {
+    background-color: #d1fae5 !important;
+    transition: background-color 2s ease;
+}
+
+/* ── Status ── */
+#status {
+    font-size: 0.85rem;
+    min-height: 1.4rem;
+}
